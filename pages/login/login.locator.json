@@ -1,0 +1,10 @@
+{
+    "loginNavigateBtn":"//div[normalize-space()='Log in']",
+    "emailTextBox":"//input[@placeholder='Email']",
+    "passwordTextBox":"//input[@placeholder='Password']",
+    "loginBtn":"//button[@type='submit']",
+    "userNameAfterLogin":"//button[@id='radix-:rk:']//div//div[1]",
+    "invalidCredsPopUp":"//li[@role='status']",
+    "acceptButton":"//button[@id='onetrust-accept-btn-handler']",
+    "lockError":"//div[contains(text(),'Firebase: Error (auth/too-many-requests).')]"
+}

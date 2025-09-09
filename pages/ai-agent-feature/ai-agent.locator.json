@@ -1,0 +1,10 @@
+{
+    "inputChatTextBox":"//input[@placeholder='Type your message...']",
+    "welcomeToPermissionTextLocator":"//p[@node='[object Object]']",
+    "whatAreYouMostTextLocator":"//h3[normalize-space()='What are you most interested in?']",
+    "PermissionAiAgentLocator":"//h3[normalize-space()='Permission Agent']",
+    "hereToHelpTextLocator":"//p[normalize-space()='Here to help you Earn More']",
+    "responseTextLocator":"//strong[normalize-space()='Permission Agent']",
+    "oldMsgHistory":"//p[normalize-space()='Hi']",
+    "timeStamp":"//body//div[@id='root']//div//div//div//div//div//div//div//div//div//div[2]//div[1]//div[2]//span[1]"
+}

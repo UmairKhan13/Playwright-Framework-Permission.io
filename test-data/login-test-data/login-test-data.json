@@ -1,0 +1,5 @@
+{
+    "userNameText" : "MK",
+    "InvalidCreds":"Invalid Credentials",
+    "lockMsgText":"Firebase: Error (auth/too-many-requests)."
+}
